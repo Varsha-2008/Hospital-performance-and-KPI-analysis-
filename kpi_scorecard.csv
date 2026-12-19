@@ -1,0 +1,7 @@
+kpi,value,target,status
+Average length of stay (days),4.64,5.0,On target
+30-day readmission rate (%),13.5,12.0,Off target
+Mortality rate (%),1.68,2.5,On target
+Average wait time (min),31.9,45.0,On target
+Patient satisfaction (1-5),3.89,4.0,Off target
+Operating margin (%),9.3,10.0,Off target
